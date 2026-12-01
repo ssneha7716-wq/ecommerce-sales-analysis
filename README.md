@@ -40,10 +40,10 @@ Python · pandas · SQL (SQLite) · Excel · Tableau
 
 ## 📸 Dashboard
 
-!\[Dashboard](dashboard.png)
+![Dashboard](dashboard.png)
 
 
-🔗 \[View the live interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/sneha.rani5088/viz/E-commercesalesanalysis\_17961359111820/Dashboard1)
+🔗 \[View the live interactive dashboard on Tableau Public] (https://public.tableau.com/app/profile/sneha.rani5088/viz/E-commercesalesanalysis_17961359111820/Dashboard1)
 
 ## 
 
